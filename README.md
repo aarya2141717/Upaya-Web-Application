@@ -23,7 +23,17 @@
 
 ## Description
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+UPAYA is a community-based local service discovery and service-request platform for Nepal. The Next.js frontend is in [`upaya/`](./upaya/README.md); the NestJS API remains in this repository root.
+
+To run the frontend from the repository root:
+
+```powershell
+npm run dev
+```
+
+This opens the frontend's login page in your default browser when the server is ready.
+
+See [`upaya/README.md`](./upaya/README.md) for routes, form behavior, and build commands.
 
 ## Project setup
 
